@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1021">
+  <meta name="description" content="Kelimetoloji Türkçe kelime oyunu için teknik destek, iletişim ve gizlilik politikası.">
+  <title>Kelimetoloji · Oyun desteği ve gizlilik</title>
+  <style>
+    * { box-sizing: border-box }
+    html { color-scheme: dark }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      color: #eef1ff;
+      font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(ellipse at 50% 10%, #283769, transparent 65%),
+                  linear-gradient(165deg, #0b1021, #161d3a 60%, #1e1b38);
+    }
+    main { width: min(34rem, 100%); text-align: center; padding: 2.5rem 1.25rem }
+    svg { width: 7.6rem; max-width: 60%; filter: drop-shadow(0 6px 12px #05071980) }
+    h1 { margin: 1rem 0 .4rem; font-size: clamp(1.9rem, 9vw, 3.5rem); line-height: 1.15; letter-spacing: -.04em; color: #ffe1a3 }
+    p { max-width: 24rem; margin: .8rem auto; color: #d8def4; text-wrap: balance }
+    nav { margin: 2rem auto; width: min(22rem, 100%); display: grid; gap: .9rem }
+    a {
+      border-radius: 1rem;
+      border: 1px solid #7787b6;
+      padding: .95rem 1rem;
+      font-weight: 650;
+      color: #eef1ff;
+      background: #202a4b;
+      text-decoration: none;
+    }
+    a:first-child { background: #ffcf76; border-color: #ffe2ae; color: #151c37 }
+    a:focus-visible { outline: 3px solid #90e7e0; outline-offset: 4px }
+    a:hover { text-decoration: underline; text-underline-offset: .2em }
+    footer { color: #b5bddb; font-size: .9rem }
+  </style>
+</head>
+<body>
+  <main>
+    <svg viewBox="0 0 124 114" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="gold" x2="0" y2="1">
+          <stop stop-color="#fff0c2"/>
+          <stop offset="1" stop-color="#ffc369"/>
+        </linearGradient>
+        <path id="tile" d="M0-29 25-14.5V14.5L0 29-25 14.5V-14.5Z" stroke="#ffca78" stroke-linejoin="round" stroke-width="3"/>
+      </defs>
+      <use href="#tile" x="62" y="32" fill="url(#gold)"/>
+      <use href="#tile" x="33" y="82" fill="#263660"/>
+      <use href="#tile" x="91" y="82" fill="#263660"/>
+      <g text-anchor="middle" font-size="27" font-weight="800" fill="#fff0c6">
+        <text x="33" y="91">Y</text>
+        <text x="62" y="41" fill="#101b35">O</text>
+        <text x="91" y="91">L</text>
+      </g>
+    </svg>
+    <h1>Kelimetoloji</h1>
+    <p>Peteklerdeki harfleri birleştir, Türkçe kelimeleri bul ve 48 duraklık dünya rotasını keşfet.</p>
+    <nav aria-label="Kelimetoloji bağlantıları">
+      <a href="/kelimetoloji-web/">Oyun desteği ve iletişim</a>
+      <a href="/kelimetoloji-web/privacy.html">Gizlilik politikası</a>
+    </nav>
+    <footer>Geliştirici · Murat Akbaş</footer>
+  </main>
+</body>
+</html>
